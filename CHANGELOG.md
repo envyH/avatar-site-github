@@ -12,11 +12,13 @@
 - Sửa lỗi tự bỏ cần câu VIP khi quay số 😂
 - Sửa một vài lỗi logic khác
 
+
 ## Cập nhật ngày 09/08/2026
 - Thêm bán nhanh nông sản
 - Thêm form cài đặt cho Auto Kim cương
 - Thêm bán vật nuôi(no check)
-- Thêm chức năng kiểm tra tài khoản đã đăng ký hoặc chưa
+- Thêm chức năng kiểm tra tài khoản đã đăng ký
+hoặc chưa
 - Cập nhật thông tin xu lượng theo thời gian thực
 (đầy đủ hơn)
 - Tối ưu Auto Quay số
@@ -27,8 +29,10 @@
 - Tối ưu Auto Tìm, Tấn công NPC
 - Cập nhật giao diện thông tin nhân vật
 - Sửa lỗi không bán đá
-- Sửa lỗi không thể bật Tự động chăm sóc khi chưa cài đặt
-- Sửa lỗi crash game khi mở shop bất kì mà menu nhân vật đang mở
+- Sửa lỗi không thể bật Tự động chăm sóc khi chưa
+cài đặt
+- Sửa lỗi crash game khi mở shop bất kì mà menu
+nhân vật đang mở
 - Sửa lỗi tự động Auto Ai cập khi mua vé thủ công
 - Cùng một vài thay đổi khác..
 
@@ -36,7 +40,8 @@
 ## Cập nhật ngày 21/06/2026
 - Cập nhật giao diện map nông trại(trong, ngoài)
 - Sửa lỗi không cập nhật sản lượng nông sản
-- Sửa lỗi crash game trên các thiết bị Symbian hay S40 của Nokia
+- Sửa lỗi crash game trên các thiết bị Symbian hay
+S40 của Nokia
 - Tối ưu một số thứ..
 
 
@@ -74,7 +79,8 @@ AutoFishing
 - Sửa lỗi mua vật phẩm khi mất kết nối
 - Sửa lỗi văng game trên một số thiết bị (e72,..) khi
 nhận dữ liệu hoạt ảnh (REQUEST_EFFECT)
-- Sửa lỗi không thể thêm tin nhắn mới vào tab tin nhắn chung khi vào lại game sau khi mất kết nối
+- Sửa lỗi không thể thêm tin nhắn mới vào tab tin
+nhắn chung khi vào lại game sau khi mất kết nối
 
 
 ## Cập nhật ngày 05/04/2026
@@ -84,10 +90,12 @@ Xoá bộ nhớ tạm
 - Tối ưu chức năng tìm khu trống khi bán đá
 - Cho phép thêm thủ công id vật phẩm không muốn
 nhận (tặng quà)
-- Cho phép thêm thủ công id vật phẩm muốn giữ lại khi Quay số
+- Cho phép thêm thủ công id vật phẩm muốn giữ lại
+khi Quay số
 - Sửa lỗi hiển thị text
 - Sửa lỗi không thể chăm sóc hết nông trại khi dùng
-quá vật phẩm ( > 99) bao gồm Chăm sóc nhanh và Chăm sóc tự động
+quá vật phẩm ( > 99) bao gồm Chăm sóc nhanh và
+Chăm sóc tự động
 
 
 ## Cập nhật ngày 22/03/2026
@@ -99,14 +107,15 @@ Kim cương
 
 
 ## Cập nhật ngày 14/03/2026
-- Cập nhật lại toàn bộ **Auto** (Tặng quà, Nâng cấp, Quay số, Chuyển xèng, Chat, Đua pet, Hô phong h.vũ, Kim
+- Cập nhật lại toàn bộ **Auto** (Tặng quà, Nâng cấp,
+Quay số, Chuyển xèng, Chat, Đua pet, Hô phong h.vũ, Kim
 cương, Bán đá, Tìm/Tấn công NPC)
 - Thêm hiển thị **thông tin xu, lượng** trong nhà ở khi
-đang mua vật phẩm, mở lại menu item khi bấm trở về
+đang mua vật phẩm, mở lại menu item khi bấm quay lại
 - Cập nhật dữ liệu tiếng **Anh - Việt**
 - Cập nhật logic **Auto Farm**
-- Tối ưu chức năng liên quan đến **Tài khoản** (thêm, sửa
-xoá, cập nhật)
+- Tối ưu chức năng liên quan đến **Tài khoản** (thêm,
+sửa, xoá, cập nhật)
 - Tối ưu vị trí con trỏ trong rương đồ
 - Sửa lỗi **Auto Ai Cập** (treo city map)
 
