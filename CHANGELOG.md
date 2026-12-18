@@ -188,7 +188,7 @@ thân như bản gốc
 
 
 ## Cập nhật ngày 16/05/2025
-- Cập nhật lại **Auto Farm**, đã bao gồm **chăm sóc cho vợ/chồng**, **bạn bè**, tuỳ chọn **tự động mua lại vật nuôi**, 
+- Cập nhật lại **Auto Farm**, đã bao gồm **chăm sóc cho  vợ/chồng**, **bạn bè**, tuỳ chọn **tự động mua lại vật nuôi**, 
 tự động **chuyển nhân vật**
 - Auto Farm có thể sử dụng **Lái buôn hỗ trợ** hoặc
 **Chăm sóc thủ công**
