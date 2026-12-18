@@ -49,8 +49,8 @@ S40 của Nokia
 - Cập nhật lại AutoClick, Auto Chuyển xèng
 - Cập nhật hiển thị thông tin (xu, lượng,..)
 - Tối ưu menu SettingEvent
-- Sửa một số lỗi liên quan đến AutoFarm:
-gợi ý cây trồng , mua vật phẩm,..
+- Sửa một số lỗi liên quan đến AutoFarm: gợi ý
+cây trồng , mua vật phẩm,..
 - Tối ưu Auto bán đá
 - Thêm ảnh cho đất level 3, 4
 - Thêm số lần trong AutoKiss, AutoHit trong nhà
@@ -72,9 +72,8 @@ gợi ý cây trồng , mua vật phẩm,..
 - Thêm tự động chuyển hạt giống nếu đạt ngưỡng
 (cần cài đặt)
 - Tối ưu tìm khu trống khi bán đá
-- Thêm tự động mua vé (lóc), cần câu (tre) khi
-AutoFishing
-- Thêm tự động bán đá khi AutoFishing
+- Thêm tự động mua vé (lóc), cần câu (tre) khi câu
+- Thêm tự động bán đá khi câu cá
 - Sửa lỗi cập nhật username, password
 - Sửa lỗi mua vật phẩm khi mất kết nối
 - Sửa lỗi văng game trên một số thiết bị (e72,..) khi
@@ -108,10 +107,10 @@ Kim cương
 
 ## Cập nhật ngày 14/03/2026
 - Cập nhật lại toàn bộ **Auto** (Tặng quà, Nâng cấp,
-Quay số, Chuyển xèng, Chat, Đua pet, Hô phong h.vũ, Kim
-cương, Bán đá, Tìm/Tấn công NPC)
+Quay số, Chuyển xèng, Chat, Đua pet, Hô phong
+hoán vũ, Kim cương, Bán đá, Tìm/Tấn công NPC)
 - Thêm hiển thị **thông tin xu, lượng** trong nhà ở khi
-đang mua vật phẩm, mở lại menu item khi bấm quay lại
+đang mua vật phẩm, mở lại menu item khi quay lại
 - Cập nhật dữ liệu tiếng **Anh - Việt**
 - Cập nhật logic **Auto Farm**
 - Tối ưu chức năng liên quan đến **Tài khoản** (thêm,
@@ -142,17 +141,19 @@ khoản
 - Thêm **Auto cho ăn xin** Con trỏ vào NPC an.xin
 - Thêm **bộ lọc** bạn bè đang online
 - Thêm chức năng **Bón phân**, **Diệt sâu/cỏ**, **Tưới nước** trong menu Cây trồng
-- Thêm **Auto sử dụng giftcode** trong cài đặt Chăm sóc
-tự động
+- Thêm **Auto sử dụng giftcode** trong cài đặt Chăm
+sóc tự động
 - Sửa lỗi **không bán hết vật nuôi** hàng loạt theo loại
 - Sửa lỗi không thể giữ cá ở **Auto Câu cá**
-- Sửa lỗi **load sai tài nguyên** khi vào **Nhà** mà trên người đang mang một số vật phẩm đặc biệt(Pet thỏ mua ở Khu mua sắm,..)
+- Sửa lỗi **load sai tài nguyên** khi vào **Nhà** mà trên
+người đang mang một số vật phẩm đặc biệt(Pet thỏ mua ở Khu mua sắm,..)
 - Sửa lỗi không thể lấy dữ liệu **Auto chuyển xèng**
 - Tối ưu **Menu NPC**
 - Tối ưu giao diện: Giờ đây nếu rương bạn có nhiều
 loại vật phẩm **cùng loại** nhưng khác màu (tóc,..) sẽ 
 **in màu** của chúng
-- Tối ưu giao diện **Cài đặt** mặc định của game giờ trông trực quan hơn (Thêm tuỳ chọn **ngôn ngữ**)
+- Tối ưu giao diện **Cài đặt** mặc định của game trông
+trực quan hơn (Thêm tuỳ chọn **ngôn ngữ**)
 - Tối ưu **Auto nâng cấp item**
 - Tối ưu **Auto NPC** (Tìm kiếm, Tấn công)
 - Tối ưu **Auto Quay số**, sửa lỗi không xoá item rác tại
@@ -161,16 +162,20 @@ lượt cuối cùng nếu cài đặt giới hạn
 
 ## Cập nhật ngày 14/08/2025
 - Sửa lỗi liên quan đến tab tin nhắn (Không hiển thị
-Tin nhắn chung nếu vừa vào lại game sau khi Mất kết nối, đứng game khi đóng tab)
+Tin nhắn chung nếu vừa vào lại game sau khi Mất
+kết nối, đứng game khi đóng tab)
 
 
 ## Cập nhật ngày 29/07/2025
 - Sửa một số lỗi liên quan đến Auto Farm
-- Tuỳ chỉnh lại giao diện nông trại (Không mở rộng hồ
-cá)
-- Cập nhật thêm một số từ không có sẵn trong font mặc định của game
-- Sửa lỗi liên quan đến Chức năng tặng quà trong Lễ đường
-- Thêm tuỳ chọn quãng nghỉ cho Auto Quay số (Sau update của TeaMobi thì có thể chỉnh quãng nghỉ ngắn hơn)
+- Tuỳ chỉnh lại giao diện nông trại (Không mở rộng
+hồ cá)
+- Cập nhật thêm một số từ không có sẵn trong font
+mặc định của game
+- Sửa lỗi liên quan đến Chức năng tặng quà trong
+Lễ đường
+- Thêm tuỳ chọn quãng nghỉ cho Auto Quay số (Sau update của TeaMobi thì có thể chỉnh quãng nghỉ
+ngắn hơn)
 
 
 ## Cập nhật ngày 01/07/2025
